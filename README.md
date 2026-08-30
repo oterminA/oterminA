@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/oterminA">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=43302e&fontSize=54&height=90&width=762&text=Soy%20Carolina%20Otermin!" alt="Hola! Soy Caro!" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=43302e&fontSize=54&height=90&width=762&text=Hola%20Soy%20Caro!" alt="Hola! Soy Caro!" />
   </a>
 </p>
 
